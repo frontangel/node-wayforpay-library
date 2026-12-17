@@ -1,4 +1,4 @@
-![npm](https://img.shields.io/npm/v/vue-custom-range-input)
+![npm](https://img.shields.io/npm/v/node-wayforpay-library)
 
 # WayForPay nodejs library
 
